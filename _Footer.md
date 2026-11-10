@@ -4,7 +4,7 @@
 
 # LUPUS CORE
 
-*## Learning - Memory - Autonomy - Social Life*
+## Learning - Memory - Autonomy - Social Life
 
 An experimental, offline artificial-life framework for **Family Time**.
 
