@@ -2,7 +2,7 @@
 
 <div align="center">
 
-** # LUPUS-CORE**
+# LUPUS CORE
 
 *## Learning - Memory - Autonomy - Social Life*
 
