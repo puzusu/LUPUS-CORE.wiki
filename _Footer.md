@@ -8,7 +8,7 @@
 
 An experimental, offline artificial-life framework for **Family Time**.
 
-[Home](Home) 路 [Source Code](https://github.com/puzusu/LUPUS-CORE) 路 [Issues](https://github.com/puzusu/LUPUS-CORE/issues)
+[Home](Home) - [Source Code](https://github.com/puzusu/LUPUS-CORE) - [Issues](https://github.com/puzusu/LUPUS-CORE/issues)
 
 <sub>Built through experimentation, curiosity, and a belief that even the smallest minds can learn.</sub>
 
