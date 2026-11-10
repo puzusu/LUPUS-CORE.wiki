@@ -2,9 +2,9 @@
 
 <div align="center">
 
-**馃惡 LUPUS-CORE**
+** # LUPUS-CORE**
 
-*Learning 路 Memory 路 Autonomy 路 Social Life*
+*## Learning - Memory - Autonomy - Social Life*
 
 An experimental, offline artificial-life framework for **Family Time**.
 
