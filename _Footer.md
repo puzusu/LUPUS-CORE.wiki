@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**🐺 LUPUS-CORE**
+**馃惡 LUPUS-CORE**
 
-*Learning · Memory · Autonomy · Social Life*
+*Learning 路 Memory 路 Autonomy 路 Social Life*
 
 An experimental, offline artificial-life framework for **Family Time**.
 
-[[Home](app://-/Home)](Home) · [[Source Code](https://github.com/puzusu/LUPUS-CORE)](https://github.com/puzusu/LUPUS-CORE) · [[Issues](https://github.com/puzusu/LUPUS-CORE/issues)](https://github.com/puzusu/LUPUS-CORE/issues)
+[Home](Home) 路 [Source Code](https://github.com/puzusu/LUPUS-CORE) 路 [Issues](https://github.com/puzusu/LUPUS-CORE/issues)
 
 <sub>Built through experimentation, curiosity, and a belief that even the smallest minds can learn.</sub>
 
